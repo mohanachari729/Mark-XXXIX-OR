@@ -84,3 +84,6 @@ Engineered by a developer building a real-world JARVIS-style assistant.
 ## Development Practice
 
 This is the first practice change on the development branch.
+## Second Practice Change
+
+This change was made in development for the second release.
